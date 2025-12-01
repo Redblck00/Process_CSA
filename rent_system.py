@@ -23,3 +23,10 @@ def find_rent_places(origin, destination):
         raise ValueError("Энэ чиглэлд мэдээлэл байхгүй")
 
     return ROUTE_RENTS[route_key]
+def get_available_routes():
+    """
+    Системд бүртгэлтэй бүх маршрутын жагсаалтыг буцаах.
+    Returns:
+        list[tuple]: (origin, destination) хосын жагсаалт
+    """
+    return list(ROUTE_RENTS.keys())
